@@ -1,0 +1,36 @@
+# === 미디어 원본 (GitHub에 올리지 않음 — 따로 백업) ===
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+*.wav
+*.WAV
+*.mp3
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.psd
+*.ai
+*.glb
+*.zip
+*.rar
+*.7z
+
+# === 대용량 데이터 ===
+*.4
+*.WINTER
+
+# === OS / 임시 파일 ===
+Thumbs.db
+desktop.ini
+.DS_Store
+*~
+*.tmp
+
+# === 작업 산출물 폴더 (미디어 위주) ===
+_workspace/
+_workspace_prev/
+output/
